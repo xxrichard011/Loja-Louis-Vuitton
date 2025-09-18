@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Louis Vuitton - Fan Site</title>
+  <link rel="icon" href="img/louis-vuitton-1-logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/louis-vuitton-4-logo.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+  <div class="d-flex flex-column min-vh-100">
+<!-- Cabeçalho -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-dark navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="/img/louis-vuitton-3-logo.png" alt="Logo" height="60px">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+          <li class="nav-item"><a class="nav-link active" href="loja.html">Loja</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Conteúdo -->
+<main class="flex-grow-1">
+  <section class="container py-5">
+    <!-- Título -->
+    <div class="text-center mb-5">
+      <h1 class="display-5 fw-bold">A Loja Louis Vuitton</h1>
+      <p class="lead text-muted">Explore nossa coleção exclusiva de moda e acessórios</p>
+    </div>
+
+    <!-- Filtros -->
+    <div class="row mb-4">
+      <div class="col-md-6 d-flex gap-3 flex-wrap">
+        <select id="filtro-categoria" class="form-select w-auto">
+          <option value="">Todas as categorias</option>
+          <option value="bolsas">Bolsas</option>
+          <option value="relogios">Relógios</option>
+          <option value="oculos">Óculos</option>
+          <option value="sapatos">Sapatos</option>
+          <option value="chapeus">Chapéus</option>
+          <option value="joias">Joias</option>
+          <option value="vestidos">Vestidos</option>
+          <option value="camisas">Camisas</option>
+          <option value="calcas">Calças</option>
+        </select>
+        <select id="filtro-genero" class="form-select w-auto">
+          <option value="">Todos os gêneros</option>
+          <option value="masculino">Masculino</option>
+          <option value="feminino">Feminino</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Vitrine de produtos -->
+    <!-- Vestidos -->
+    <div class="row">
+      <div class="col-md-3 mb-4 produto" id="vestidos" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria1.avif" class="card-img-top" alt="Vestido Polo">
+          <div class="card-body">
+            <h5 class="card-title">Vestido Polo em Gabardine Tecnológico</h5>
+            <p class="card-text">R$ 15.900,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria2.avif" class="card-img-top" alt="Vestido em Jersey Tecnológico">
+          <div class="card-body">
+            <h5 class="card-title">Vestido em Jersey Tecnológico</h5>
+            <p class="card-text">R$ 14.300,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria3.avif" class="card-img-top" alt="Vestido Plissado">
+          <div class="card-body">
+            <h5 class="card-title">Vestido Plissado com Color Blocking</h5>
+            <p class="card-text">R$ 17.900,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/vestido1.avif" class="card-img-top" alt="Vestido de Amarrar de Alfaiataria">
+          <div class="card-body">
+            <h5 class="card-title">Vestido de Amarrar de Alfaiataria</h5>
+            <p class="card-text">R$ 29.400,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/vestido2.avif" class="card-img-top" alt="Vestido Polo em Piquet de Algodão">
+          <div class="card-body">
+            <h5 class="card-title">Vestido Polo em Piquet de Algodão</h5>
+            <p class="card-text">R$ 11.800,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/vestido3.avif" class="card-img-top" alt="Vestido com Cordão e Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Vestido com Cordão e Monogram na Frente</h5>
+            <p class="card-text">R$ 11.800,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/vestido4.avif" class="card-img-top" alt="Vestido Polo de Malha">
+          <div class="card-body">
+            <h5 class="card-title">Vestido Polo de Malha com Detalhes de Listras</h5>
+            <p class="card-text">R$ 20.400,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="vestidos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/vestido5.avif" class="card-img-top" alt="Minivestido de Corte Boxy">
+          <div class="card-body">
+            <h5 class="card-title">Minivestido de Corte Boxy com Botões na Frente</h5>
+            <p class="card-text">R$ 54.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bolsas -->
+      <div class="col-md-3 mb-4 produto" id="bolsas" data-categoria="bolsas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria10.0.avif" class="card-img-top" alt="Bolsa Coussin Hobo">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa Coussin Hobo</h5>
+            <p class="card-text">R$ 16.800,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria11.1.avif" class="card-img-top" alt="Bolsa No Way Vibe">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa No Way Vibe</h5>
+            <p class="card-text">R$ 20.400,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria12.2.avif" class="card-img-top" alt="Bolsa Side Trunk MM">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa Side Trunk MM</h5>
+            <p class="card-text">R$ 24.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria13.3.avif" class="card-img-top" alt="Bolsa Speedy Cargo Vibe">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa Speedy Cargo Vibe</h5>
+            <p class="card-text">R$ 15.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/bolsa1.avif" class="card-img-top" alt="Bolsa Keepall Frontal Cargo Retrô 25">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa Keepall Frontal Cargo Retrô 25</h5>
+            <p class="card-text">R$ 21.700,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/bolsa2.avif" class="card-img-top" alt="Bolsa de Viagem Keepall Bandoulière 27">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa de Viagem Keepall Bandoulière 27</h5>
+            <p class="card-text">R$ 18.200,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/bolsa3.avif" class="card-img-top" alt="Bolsa de Viagem Keepall Bandoulière 30">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa de Viagem Keepall Bandoulière 30</h5>
+            <p class="card-text">R$ 19.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="bolsas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria4.avif" class="card-img-top" alt="Bolsa de Viagem Keepall Bandoulière 25">
+          <div class="card-body">
+            <h5 class="card-title">Bolsa de Viagem Keepall Bandoulière 25</h5>
+            <p class="card-text">R$ 16.700,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Relógios -->
+      <div class="col-md-3 mb-4 produto" id="relogios" data-categoria="relogios" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria5.avif" class="card-img-top" alt="Louis Vuitton Platinum and Diamonds">
+          <div class="card-body">
+            <h5 class="card-title">Louis Vuitton Escale Platinum and Diamonds</h5>
+            <p class="card-text">R$ 430.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="relogios" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/relogio1.avif" class="card-img-top" alt="Louis Vuitton Escale Ouro Rosa">
+          <div class="card-body">
+            <h5 class="card-title">Louis Vuitton Escale Ouro Rosa</h5>
+            <p class="card-text">R$ 320.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>             
+      <div class="col-md-3 mb-4 produto" data-categoria="relogios" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/relogio2.avif" class="card-img-top" alt="Louis Vuitton Escale Platina">
+          <div class="card-body">
+            <h5 class="card-title">Louis Vuitton Escale Platina Blue</h5>
+            <p class="card-text">R$ 580.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div> 
+      <div class="col-md-3 mb-4 produto" data-categoria="relogios" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/relogio3.avif" class="card-img-top" alt="Louis Vuitton Escale Ouro Preto">
+          <div class="card-body">
+            <h5 class="card-title">Louis Vuitton Escale Ouro Preto</h5>
+            <p class="card-text">R$ 385.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div> 
+
+      <!-- Óculos -->
+      <div class="col-md-3 mb-4 produto" id="oculos" data-categoria="oculos" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria6.avif" class="card-img-top" alt="Óculos de Sol Arredondados LV Frog">
+          <div class="card-body">
+            <h5 class="card-title">Óculos de Sol Arredondados LV Frog</h5>
+            <p class="card-text">R$ 3.950,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>        
+      <div class="col-md-3 mb-4 produto" data-categoria="oculos" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/oculos1.avif" class="card-img-top" alt="Óculos de Sol Retangulares LV Clash">
+          <div class="card-body">
+            <h5 class="card-title">Óculos de Sol Retangulares LV Clash</h5>
+            <p class="card-text">R$ 3.150,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>  
+      <div class="col-md-3 mb-4 produto" data-categoria="oculos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/oculos2.avif" class="card-img-top" alt="Óculos de Sol Gatinho S-Lock">
+          <div class="card-body">
+            <h5 class="card-title">Óculos de Sol Gatinho S-Lock LV</h5>
+            <p class="card-text">R$ 3.650,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>  
+      <div class="col-md-3 mb-4 produto" data-categoria="oculos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/oculos3.avif" class="card-img-top" alt="Óculos de Sol Monogram Tribute">
+          <div class="card-body">
+            <h5 class="card-title">Óculos de Sol Monogram Tribute</h5>
+            <p class="card-text">R$ 4.550,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>  
+
+      <!-- Sapatos -->
+      <div class="col-md-3 mb-4 produto" id="sapatos" data-categoria="sapatos" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria7.avif" class="card-img-top" alt="Tênis LV Trainer Aqua">
+          <div class="card-body">
+            <h5 class="card-title">Tênis LV Trainer Aqua</h5>
+            <p class="card-text">R$ 14.200,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato1.avif" class="card-img-top" alt="Tênis LV Street Vinho">
+          <div class="card-body">
+            <h5 class="card-title">Tênis LV Street Vinho</h5>
+            <p class="card-text">R$ 8.800,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato2.avif" class="card-img-top" alt="Tênis LV Classic Blue">
+          <div class="card-body">
+            <h5 class="card-title">Tênis LV Classic Blue</h5>
+            <p class="card-text">R$ 10.100,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato3.avif" class="card-img-top" alt="Tênis LV Garfield Iconic">
+          <div class="card-body">
+            <h5 class="card-title">Tênis LV Garfield Iconic</h5>
+            <p class="card-text">R$ 37.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato4.avif" class="card-img-top" alt="Sandália LV Isola">
+          <div class="card-body">
+            <h5 class="card-title">Sandália LV Isola</h5>
+            <p class="card-text">R$ 7.200,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato5.avif" class="card-img-top" alt="LV Sunset Flat Comfort Sandal">
+          <div class="card-body">
+            <h5 class="card-title">LV Sunset Comfort Sandal</h5>
+            <p class="card-text">R$ 8.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato6.avif" class="card-img-top" alt="LV Sunset Flat Comfort Sandal">
+          <div class="card-body">
+            <h5 class="card-title">Tênis LV Trainer Summer</h5>
+            <p class="card-text">R$ 11.400,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="sapatos" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sapato7.avif" class="card-img-top" alt="Ankle Boot Flat Territory">
+          <div class="card-body">
+            <h5 class="card-title">Ankle Boot Flat Territory</h5>
+            <p class="card-text">R$ 11.800,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chapéus -->
+      <div class="col-md-3 mb-4 produto" id="chapeus" data-categoria="chapeus" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria8.avif" class="card-img-top" alt="Boné Demim">
+          <div class="card-body">
+            <h5 class="card-title">Boné Demim</h5>
+            <p class="card-text">R$ 4.200,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="chapeus" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/chapeu1.avif" class="card-img-top" alt="Chapéu Bucket Only LV">
+          <div class="card-body">
+            <h5 class="card-title">Chapéu Bucket Only LV</h5>
+            <p class="card-text">R$ 2.750,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="chapeus" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/chapeu2.avif" class="card-img-top" alt="Gorro LV Crush Damoflage">
+          <div class="card-body">
+            <h5 class="card-title">Gorro LV Crush Damoflage</h5>
+            <p class="card-text">R$ 3.850,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="chapeus" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/chapeu3.avif" class="card-img-top" alt="Boné LV Move">
+          <div class="card-body">
+            <h5 class="card-title">Boné LV Move</h5>
+            <p class="card-text">R$ 3.050,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+    <!-- Camisas -->
+      <div class="col-md-3 mb-4 produto" id="camisas" data-categoria="camisas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa1.avif" class="card-img-top" alt="Camisa Polo em Mesclada de Manga Curta">
+          <div class="card-body">
+            <h5 class="card-title">Camisa Polo em Mesclada de Manga Curta</h5>
+            <p class="card-text">R$ 8.350,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa2.avif" class="card-img-top" alt="Camiseta Estampada em Piquet de Algodão">
+          <div class="card-body">
+            <h5 class="card-title">Camiseta Estampada em Piquet de Algodão</h5>
+            <p class="card-text">R$ 7.250,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa3.avif" class="card-img-top" alt="Camisa Jeans de Manga Curta">
+          <div class="card-body">
+            <h5 class="card-title">Camisa Jeans de Manga Curta LV</h5>
+            <p class="card-text">R$ 8.950,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa4.avif" class="card-img-top" alt="Camisa de Manga Curta Estampada com o Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Camisa de Manga Curta Estampada com o Monogram</h5>
+            <p class="card-text">R$ 12.050,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa5.avif" class="card-img-top" alt="Camiseta com Monogram Estonado Rose">
+          <div class="card-body">
+            <h5 class="card-title">Camiseta com Monogram Estonado Rose</h5>
+            <p class="card-text">R$ 7.750,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa6.avif" class="card-img-top" alt="Camiseta com Textura e Estampa de Patches">
+          <div class="card-body">
+            <h5 class="card-title">Camiseta com Textura e Estampa de Patches</h5>
+            <p class="card-text">R$ 6.900,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa7.avif" class="card-img-top" alt="Blusa de Malha com Xadrez Gráfico">
+          <div class="card-body">
+            <h5 class="card-title">Blusa de Malha com Xadrez Gráfico</h5>
+            <p class="card-text">R$ 18.600,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="camisas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/camisa8.avif" class="card-img-top" alt="Camiseta com Echarpe Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Camiseta com Echarpe Monogram</h5>
+            <p class="card-text">R$ 8.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+<!-- Calças -->
+      <div class="col-md-3 mb-4 produto" id="calcas" data-categoria="calcas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça1.avif" class="card-img-top" alt="Calça de Skatista em Jeans Damier">
+          <div class="card-body">
+            <h5 class="card-title">Calça de Skatista em Jeans Damier</h5>
+            <p class="card-text">R$ 13.100,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça2.avif" class="card-img-top" alt="Calça Utilitária em Jeans Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Calça Utilitária em Jeans Monogram</h5>
+            <p class="card-text">R$ 8.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça3.avif" class="card-img-top" alt="Calça Jeans de Skatista LV">
+          <div class="card-body">
+            <h5 class="card-title">Calça Jeans de Skatista Black LV</h5>
+            <p class="card-text">R$ 18.600,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="masculino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça4.avif" class="card-img-top" alt="Calça Jeans de Skatista com Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Calça Jeans de Skatista com Monogram</h5>
+            <p class="card-text">R$ 13.900,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça5.avif" class="card-img-top" alt="Calça de Alfaiataria em Lã com Pregas">
+          <div class="card-body">
+            <h5 class="card-title">Calça de Alfaiataria em Lã com Pregas</h5>
+            <p class="card-text">R$ 17.800,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça6.avif" class="card-img-top" alt="Calça Jeans Reta com Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Calça Jeans Reta com Monogram</h5>
+            <p class="card-text">R$ 15.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça7.avif" class="card-img-top" alt="Calça Cargo em Jersey Tecnológico">
+          <div class="card-body">
+            <h5 class="card-title">Calça Cargo em Jersey Tecnológico</h5>
+            <p class="card-text">R$ 20.400,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="calcas" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/calça8.avif" class="card-img-top" alt="Calça de Corte Reto com Cinto Elástico Monogram">
+          <div class="card-body">
+            <h5 class="card-title">Calça de Corte Reto com Cinto Elástico Monogram</h5>
+            <p class="card-text">R$ 11.700,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Joias -->
+      <div class="col-md-3 mb-4 produto" id="joias" data-categoria="joias" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia1.avif" class="card-img-top" alt="Anel Múltiplo Idylle Blossom em Ouro Rosa e Diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Anel Múltiplo Idylle Blossom em Ouro Rosa e Diamantes</h5>
+            <p class="card-text">R$ 23.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia2.avif" class="card-img-top" alt="Pulseira Idylle Blossom, três ouros e diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Pulseira Idylle Blossom, três ouros e diamantes</h5>
+            <p class="card-text">R$ 39.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/galeria9.avif" class="card-img-top" alt="Anel Tumbler em Ouro Branco e Diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Anel Tumbler em Ouro Branco e Diamantes</h5>
+            <p class="card-text">R$ 93.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia4.avif" class="card-img-top" alt="Pingente Grande LV Idylle Blossom em Ouro Amarelo e Diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Pingente LV Idylle Blossom em Ouro e Diamantes</h5>
+            <p class="card-text">R$ 174.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia5.avif" class="card-img-top" alt="Brinco Idylle Blossom LV em Diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Brinco Idylle Blossom LV em Diamantes</h5>
+            <p class="card-text">R$ 9.400,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia6.avif" class="card-img-top" alt="Pulseira Les Gastons Vuitton em Ouro Branco e Diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Pulseira Les Gastons Vuitton em Ouro Branco e Diamantes</h5>
+            <p class="card-text">R$ 127.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia7.avif" class="card-img-top" alt="Brinco LV Volt One em Ouro e Diamantes">
+          <div class="card-body">
+            <h5 class="card-title">Brinco LV Volt One em Ouro e Diamantes</h5>
+            <p class="card-text">R$ 30.500,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 mb-4 produto" data-categoria="joias" data-genero="masculino,feminino">
+        <div class="card h-100 shadow-sm">
+          <img src="img/joia8.avif" class="card-img-top" alt="Colar com Pingente Color Blossom XL em Ouro Rosa">
+          <div class="card-body">
+            <h5 class="card-title">Colar com Pingente Color Blossom XL em Ouro Rosa</h5>
+            <p class="card-text">R$ 68.000,00</p>
+            <a href="#" class="btn btn-dark w-100">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- 1 -->
+      <div class="col-md-4 text-md-start text-center mb-3 mb-md-0">
+        <p class="mb-0">&copy; 2025 - Desenvolvido por Richard Silverio</p>
+      </div>
+      <!-- 2 -->
+      <div class="col-md-4 text-center mb-3 mb-md-0"></div>
+      <!-- 3 -->
+      <div class="col-md-4 text-md-end text-center">
+        <a href="#" style="text-decoration: none;" class="text-white me-3"><i class="bi bi-telephone">  (11) 99999-9999</i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<!-- Script personalizado -->
+<script src="js/script.js"></script>
+</body>
+</html>
